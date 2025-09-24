@@ -169,10 +169,3 @@ agente = AgenteMemorice(tablero_personalizado)
 agente.resolver()
 ```
 
-## Autor
-
-Proyecto desarrollado como parte de la materia Aplicaciones de Inteligencia Artificial.
-
-## Licencia
-
-Este proyecto es de código abierto y está disponible para fines educativos.
